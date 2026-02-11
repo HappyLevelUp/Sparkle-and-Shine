@@ -6,7 +6,7 @@ const msg = `ciee ulangg tahunn nii
 barakallah tinaaa🥳
 This appreciation is for my bestie who turns 21 today!
 
-Happiest birthday to my 911 call whenever I don’t know what to do, my partner in almost everything, and the person who always knows how to make things feel okay again. (anjaii inggris hehe)
+Happiest birthday to my 911 call whenever I don’t know what to do, my partner in almost everything, and the person who always knows how to make things feel okay again. (biar kerenn hehe)
 
 semogaa panjang umur, sehat selalu, dilancarkan rezeki dan segala urusannya, semoga hari hari tina dipenuhi hal hal baik, penuh keberkahan, keselamatan, dan kebahagiaan✨
 
@@ -99,3 +99,4 @@ function startTypewriter() {
   }
   type();
 }
+
