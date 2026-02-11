@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Tina! 🥳</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="music-btn" onclick="toggleMusic()">🔇</button>
+    <audio id="bday-audio" loop>
+      <source src="Pretty Eyes.mp3" type="audio/mpeg" />
+    </audio>
+
+    <div id="game-area"></div>
+
+    <div class="container">
+      <div id="stage-welcome" class="stage active">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/616/616430.png"
+          class="mascot"
+          alt="Kucing Lucu"
+        />
+        <h1 class="blue-title">Hai tinaaaaa</h1>
+        <p class="sub-text" style="margin-top: 10px">
+          i made this just for you! play a little game to unlock your surprise
+        </p>
+        <button class="btn-action" onclick="startApp()">Mulai Game 🎮</button>
+      </div>
+
+      <div id="stage-game" class="stage">
+        <h1 style="font-size: 1.8rem; margin-bottom: 10px; color: var(--mocha)">
+          Pecahkan 15 Balon okaiii! 🎈
+        </h1>
+        <div
+          style="
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--mocha);
+            margin-bottom: 10px;
+          "
+        >
+          Skor: <span id="score">0</span> / 15
+        </div>
+        <p class="sub-text">Pecahkan balon untuk lanjut yaa!</p>
+      </div>
+
+      <div id="stage-cake" class="stage">
+        <h1
+          style="
+            font-size: 1.8rem;
+            color: var(--mocha);
+            font-family: var(--font-display);
+          "
+        >
+          Make a Wish, Tina... ✨
+        </h1>
+        <div class="cake-box">
+          <div class="cake">
+            <div class="candle" onclick="blowCandle()">
+              <div class="flame" id="flame"></div>
+            </div>
+          </div>
+        </div>
+        <p id="cake-status" style="opacity: 0.6">
+          Klik lilinnya buat ditiup! 🎂
+        </p>
+      </div>
+
+      <div id="stage-final" class="stage">
+        <img
+          src="Screenshot_2026-02-11_004236-removebg-preview.png"
+          class="mascot"
+          style="width: 120px"
+          alt="Kucing Senang"
+        />
+        <h1 style="font-size: 1.8rem; color: #4b7bec; margin-bottom: 10px">
+          HAPPY BIRTHDAY, A wish for u on ur birthday! 🥳
+        </h1>
+        <div id="message-box"></div>
+        <div id="gallery-container" class="gallery-container">
+          <h1
+            style="
+              font-size: 1.8rem;
+              margin: 30px 0;
+              color: var(--mocha);
+              font-family: var(--font-display);
+            "
+          >
+            hehe📸
+          </h1>
+          <div class="gallery-grid">
+            <img src="1,1.jpeg" alt="" /><img src="1.jpeg" alt="" /><img
+              src="2.jpeg"
+              alt="T"
+            />
+            <img src="3.jpeg" alt="" /><img src="4.jpeg" alt="" /><img
+              src="25.jpeg"
+              alt=""
+            />
+            <img src="5.jpeg" alt="" /><img src="6.jpeg" alt="" /><img
+              src="7.jpeg"
+              alt=""
+            />
+            <img src="8.jpeg" alt="" /><img src="9.jpeg" alt="" /><img
+              src="26.jpeg"
+              alt=""
+            />
+            <img src="10.jpeg" alt="" /><img src="11.jpeg" alt="" /><img
+              src="12.jpeg"
+              alt=""
+            />
+            <img src="13.jpeg" alt="" /><img src="14.jpeg" alt="Tina" /><img
+              src="15.jpeg"
+              alt=""
+            />
+            <img src="16.jpeg" alt="" /><img src="17.jpeg" alt="" /><img
+              src="18.jpeg"
+              alt=""
+            />
+            <img src="19.jpeg" alt="" /><img src="20.jpeg" alt="" /><img
+              src="21.jpeg"
+              alt=""
+            />
+            <img src="22.jpeg" alt="" /><img src="23.jpeg" alt="" /><img
+              src="24.jpeg"
+              alt=""
+            />
+            <img src="27.jpeg" alt="" /><img src="28.jpeg" alt="" /><img
+              src="29.jpeg"
+              alt=""
+            />
+          </div>
+          <p style="margin-top: 20px; font-style: italic; opacity: 0.6">
+            Be happy always, Tina🫶🏻✨
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
